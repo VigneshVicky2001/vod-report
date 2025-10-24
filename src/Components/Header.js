@@ -5,19 +5,19 @@ import qp_logo from '../Assets/quickplay-logo-color-white.png';
 import LogoutIcon from '@mui/icons-material/Logout';
 import { signOut } from 'firebase/auth';
 import { auth } from '../firebaseConfig';
-import { useAuth } from './AuthContext';
+// import { useAuth } from './AuthContext';
 
 const Header = () => {
-  const { user } = useAuth();
+  // const { user } = useAuth();
   const navigate = useNavigate();
-  if (!user) {
-    navigate('/');
-  }
+  // if (!user) {
+  //   navigate('/');
+  // }
   const location = useLocation();
 
   const handleLogout = async () => {
     try {
-      await signOut(auth);
+      // await signOut(auth);
       navigate('/');
     } catch (error) {
       console.error('Error during logout:', error);
